@@ -1,0 +1,21 @@
+{
+  "name": "editorial-cut-craft",
+  "owner": {
+    "name": "Batu1-1an"
+  },
+  "metadata": {
+    "description": "Video-editing craft rules, cut-sheet planning and a pre-export review gate for AI agents",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "editorial-cut-craft",
+      "description": "Tool-agnostic editing craft for agents: cut continuity, pacing, match cuts, speed ramps, J/L-cuts, sound bridges, launch hooks and a Pass 4 pre-export gate. Works with HyperFrames, Remotion, FFmpeg, Premiere, DaVinci Resolve and After Effects.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/editorial-cut-craft"
+      ]
+    }
+  ]
+}
